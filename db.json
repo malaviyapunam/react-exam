@@ -1,0 +1,131 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "name": "Deluxe King Room",
+      "type": "deluxe",
+      "price": 150,
+      "capacity": 2,
+      "size": 35,
+      "description": "Spacious deluxe room with a king-sized bed, modern amenities, and a stunning city view. Perfect for couples or business travelers seeking comfort and luxury.",
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80",
+      "amenities": [
+        "Free Wi-Fi",
+        "Air Conditioning",
+        "Flat-screen TV",
+        "Mini Bar",
+        "Coffee Machine",
+        "In-room Safe",
+        "Private Bathroom"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Standard Twin Room",
+      "type": "standard",
+      "price": 100,
+      "capacity": 2,
+      "size": 28,
+      "description": "Comfortable standard room with two twin beds, essential amenities, and a cozy atmosphere. Ideal for friends or colleagues traveling together.",
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80",
+      "amenities": [
+        "Free Wi-Fi",
+        "Air Conditioning",
+        "Flat-screen TV",
+        "Work Desk",
+        "Private Bathroom"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Executive Suite",
+      "type": "suite",
+      "price": 250,
+      "capacity": 3,
+      "size": 50,
+      "description": "Luxurious suite featuring a separate living area, premium amenities, and panoramic views. Experience the ultimate in comfort and sophistication.",
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+      "amenities": [
+        "Free Wi-Fi",
+        "Air Conditioning",
+        "Flat-screen TV",
+        "Mini Bar",
+        "Coffee Machine",
+        "In-room Safe",
+        "Private Bathroom",
+        "Separate Living Area",
+        "Bathrobe & Slippers",
+        "24-hour Room Service"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Family Room",
+      "type": "deluxe",
+      "price": 180,
+      "capacity": 4,
+      "size": 45,
+      "description": "Spacious family room with one king bed and two twin beds, designed to accommodate families comfortably. Enjoy a memorable stay with your loved ones.",
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+      "amenities": [
+        "Free Wi-Fi",
+        "Air Conditioning",
+        "Flat-screen TV",
+        "Mini Fridge",
+        "Coffee Machine",
+        "In-room Safe",
+        "Private Bathroom",
+        "Extra Towels"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Standard Queen Room",
+      "type": "standard",
+      "price": 120,
+      "capacity": 2,
+      "size": 30,
+      "description": "Cozy standard room with a queen-sized bed and all essential amenities for a comfortable stay. Perfect for solo travelers or couples on a budget.",
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+      "amenities": [
+        "Free Wi-Fi",
+        "Air Conditioning",
+        "Flat-screen TV",
+        "Work Desk",
+        "Private Bathroom"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Presidential Suite",
+      "type": "suite",
+      "price": 350,
+      "capacity": 4,
+      "size": 75,
+      "description": "Our most prestigious accommodation featuring a spacious bedroom, separate living and dining areas, and premium amenities. Experience unparalleled luxury and personalized service.",
+      "isAvailable": true,
+      "imageUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80",
+      "amenities": [
+        "Free Wi-Fi",
+        "Air Conditioning",
+        "Multiple Flat-screen TVs",
+        "Mini Bar",
+        "Espresso Machine",
+        "In-room Safe",
+        "Luxury Bathroom",
+        "Separate Living Area",
+        "Dining Area",
+        "Bathrobe & Slippers",
+        "24-hour Room Service",
+        "Welcome Champagne",
+        "Complimentary Breakfast"
+      ]
+    }
+  ],
+  "reservations": []
+}
